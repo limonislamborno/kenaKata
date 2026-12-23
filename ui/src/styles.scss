@@ -1,0 +1,133 @@
+:root {
+  --kk-primary: #C45732;
+  --kk-primary-dark: #A24322;
+  --kk-secondary: #111111;
+  --kk-accent: #D4A373;
+  --kk-bg: #FFFFFF;
+  --kk-surface: #FFFFFF;
+  --kk-text: #111111;
+  --kk-muted: #666666;
+  --kk-border: #E5E5E5;
+  --kk-font-heading: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  --kk-font-body: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --kk-radius: 0px;
+  --kk-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--kk-bg);
+  color: var(--kk-text);
+  font-family: var(--kk-font-body);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .kk-serif {
+  font-family: var(--kk-font-heading);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+.kk-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.kk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 24px;
+  border-radius: var(--kk-radius);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+
+  &.kk-btn-primary {
+    background: var(--kk-primary);
+    color: #fff;
+    &:hover { background: var(--kk-primary-dark); }
+  }
+
+  &.kk-btn-dark {
+    background: var(--kk-secondary);
+    color: #fff;
+    &:hover { opacity: 0.9; }
+  }
+
+  &.kk-btn-outline {
+    background: transparent;
+    border-color: var(--kk-secondary);
+    color: var(--kk-secondary);
+    &:hover {
+      background: var(--kk-secondary);
+      color: #fff;
+    }
+  }
+
+  &.kk-btn-sm {
+    padding: 7px 14px;
+    font-size: 12px;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.kk-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 3px;
+  background: var(--kk-primary);
+  color: #fff;
+}
+
+.kk-input, .kk-select, .kk-textarea {
+  width: 100%;
+  padding: 10px 13px;
+  border: 1px solid var(--kk-border);
+  border-radius: var(--kk-radius);
+  background: var(--kk-surface);
+  color: var(--kk-text);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+
+  &:focus {
+    border-color: var(--kk-primary);
+  }
+}
